@@ -1,7 +1,7 @@
-package com.example.Checkins.dao;
+package main.java.com.example.Checkins.dao;
 
 
-import com.example.Checkins.entity.User;
+import main.java.com.example.Checkins.entity.User;
 import org.jdbi.v3.sqlobject.config.RegisterBeanMapper;
 import org.jdbi.v3.sqlobject.customizer.Bind;
 import org.jdbi.v3.sqlobject.locator.UseClasspathSqlLocator;

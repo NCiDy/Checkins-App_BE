@@ -1,4 +1,4 @@
-package com.example.Checkins.repository;
+package main.java.com.example.Checkins.repository;
 
 public class QrCodeRepository {
 }

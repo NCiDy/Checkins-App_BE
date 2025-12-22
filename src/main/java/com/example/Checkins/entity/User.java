@@ -1,4 +1,4 @@
-package com.example.Checkins.entity;
+package main.java.com.example.Checkins.entity;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
