@@ -1,6 +1,6 @@
-package main.java.com.example.Checkins.exception;
+package com.example.checkins.exception;
 
-import main.java.com.example.Checkins.common.response.ApiResponse;
+import com.example.checkins.common.response.ApiResponse;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;

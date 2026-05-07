@@ -1,9 +1,9 @@
-package main.java.com.example.Checkins.controller;
+package com.example.checkins.controller;
 
-import main.java.com.example.Checkins.entity.User;
-import main.java.com.example.Checkins.service.UserService;
-import main.java.com.example.Checkins.common.response.ApiResponse;
-import main.java.com.example.Checkins.dto.response.UserResponse;
+import com.example.checkins.entity.User;
+import com.example.checkins.service.UserService;
+import com.example.checkins.common.response.ApiResponse;
+import com.example.checkins.dto.response.UserResponse;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;

@@ -1,8 +1,8 @@
-package main.java.com.example.Checkins.repository.impl;
+package com.example.checkins.repository.impl;
 
-import main.java.com.example.Checkins.dao.UserDao;
-import main.java.com.example.Checkins.entity.User;
-import main.java.com.example.Checkins.repository.UserRepository;
+import com.example.checkins.dao.UserDao;
+import com.example.checkins.entity.User;
+import com.example.checkins.repository.UserRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.Optional;

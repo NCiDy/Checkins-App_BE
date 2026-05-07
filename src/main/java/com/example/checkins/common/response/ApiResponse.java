@@ -1,4 +1,4 @@
-package main.java.com.example.Checkins.common.response;
+package com.example.checkins.common.response;
 
 import com.fasterxml.jackson.annotation.JsonInclude;
 import lombok.*;

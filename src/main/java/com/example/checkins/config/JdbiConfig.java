@@ -1,6 +1,6 @@
-package main.java.com.example.Checkins.config;
+package com.example.checkins.config;
 
-import main.java.com.example.Checkins.dao.UserDao;
+import com.example.checkins.dao.UserDao;
 import org.jdbi.v3.core.Jdbi;
 import org.jdbi.v3.sqlobject.SqlObjectPlugin;
 import org.springframework.context.annotation.Bean;

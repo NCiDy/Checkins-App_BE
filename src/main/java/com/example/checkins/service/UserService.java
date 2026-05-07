@@ -1,7 +1,7 @@
-package main.java.com.example.Checkins.service;
+package com.example.checkins.service;
 
-import main.java.com.example.Checkins.entity.User;
-import main.java.com.example.Checkins.repository.UserRepository;
+import com.example.checkins.entity.User;
+import com.example.checkins.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
 @Service

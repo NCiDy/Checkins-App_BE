@@ -1,4 +1,4 @@
-package main.java.com.example.Checkins.dto.response;
+package com.example.checkins.dto.response;
 
 import lombok.*;
 

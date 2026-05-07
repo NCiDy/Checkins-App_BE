@@ -1,6 +1,6 @@
-package main.java.com.example.Checkins.repository;
+package com.example.checkins.repository;
 
-import main.java.com.example.Checkins.entity.User;
+import com.example.checkins.entity.User;
 
 import java.util.Optional;
 
