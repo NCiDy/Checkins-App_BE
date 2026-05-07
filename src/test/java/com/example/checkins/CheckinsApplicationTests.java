@@ -1,4 +1,4 @@
-package com.example.Checkins;
+package com.example.checkins;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

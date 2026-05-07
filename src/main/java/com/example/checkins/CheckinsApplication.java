@@ -1,8 +1,7 @@
-package main.java.com.example.Checkins;
+package com.example.checkins;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
-
 @SpringBootApplication
 public class CheckinsApplication {
 
