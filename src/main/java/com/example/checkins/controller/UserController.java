@@ -1,6 +1,6 @@
 package com.example.checkins.controller;
 
-import com.example.checkins.entity.User;
+import com.example.checkins.entity.user.User;
 import com.example.checkins.service.UserService;
 import com.example.checkins.common.response.ApiResponse;
 import com.example.checkins.dto.response.UserResponse;

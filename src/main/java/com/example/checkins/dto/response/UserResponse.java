@@ -1,6 +1,6 @@
 package com.example.checkins.dto.response;
 
-import com.example.checkins.entity.User;
+import com.example.checkins.entity.user.User;
 import lombok.*;
 
 import java.time.LocalDateTime;

@@ -1,7 +1,7 @@
 package com.example.checkins.repository.impl;
 
 import com.example.checkins.dao.UserDao;
-import com.example.checkins.entity.User;
+import com.example.checkins.entity.user.User;
 import com.example.checkins.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Repository;

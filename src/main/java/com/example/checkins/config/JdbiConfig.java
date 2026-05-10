@@ -1,7 +1,9 @@
 package com.example.checkins.config;
 
 import com.example.checkins.dao.ExpenseCategoryDao;
+import com.example.checkins.dao.UserAuthDao;
 import com.example.checkins.dao.UserDao;
+import com.example.checkins.dao.UserRoleDao;
 import org.jdbi.v3.core.Jdbi;
 import org.jdbi.v3.sqlobject.SqlObjectPlugin;
 import org.springframework.context.annotation.Bean;
@@ -27,6 +29,16 @@ public class JdbiConfig {
     @Bean
     public ExpenseCategoryDao expenseCategoryDao(Jdbi jdbi) {
         return jdbi.onDemand(ExpenseCategoryDao.class);
+    }
+
+    @Bean
+    public UserAuthDao userAuthDao(Jdbi jdbi) {
+        return jdbi.onDemand(UserAuthDao.class);
+    }
+
+    @Bean
+    public UserRoleDao userRoleDao(Jdbi jdbi) {
+        return jdbi.onDemand(UserRoleDao.class);
     }
 
 }
