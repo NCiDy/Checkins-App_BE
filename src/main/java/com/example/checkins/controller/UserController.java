@@ -21,11 +21,7 @@ public class UserController {
     @GetMapping("/{id}")
     public ApiResponse<UserResponse> getUser(@PathVariable int id) {
         User user = userService.getUserById(id);
-        UserResponse response = UserResponse.builder()
-                .id(user.getId())
-                .username(user.getUsername())
-                .email(user.getEmail())
-                .build();
+        UserResponse response = new UserResponse(user);
         return ApiResponse.success("200", "Success", response);
     }
 }

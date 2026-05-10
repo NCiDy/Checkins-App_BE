@@ -1,5 +1,6 @@
 package com.example.checkins.config;
 
+import com.example.checkins.dao.ExpenseCategoryDao;
 import com.example.checkins.dao.UserDao;
 import org.jdbi.v3.core.Jdbi;
 import org.jdbi.v3.sqlobject.SqlObjectPlugin;
@@ -21,6 +22,11 @@ public class JdbiConfig {
     @Bean
     public UserDao userDao(Jdbi jdbi) {
         return jdbi.onDemand(UserDao.class);
+    }
+
+    @Bean
+    public ExpenseCategoryDao expenseCategoryDao(Jdbi jdbi) {
+        return jdbi.onDemand(ExpenseCategoryDao.class);
     }
 
 }
