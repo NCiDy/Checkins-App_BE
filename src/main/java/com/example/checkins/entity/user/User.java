@@ -1,9 +1,6 @@
 package com.example.checkins.entity.user;
 
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.time.LocalDateTime;
 
@@ -11,14 +8,15 @@ import java.time.LocalDateTime;
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
+@Builder
 public class User {
     private int id;
 
     private String username;
 
-    private String fullName;
+    private String full_name;
 
-    private String avatarUrl;
+    private String avatar_url;
 
     private String bio;
 

@@ -15,9 +15,9 @@ public class UserResponse {
 
     private String username;
 
-    private String fullName;
+    private String full_name;
 
-    private String avatarUrl;
+    private String avatar_url;
 
     private String bio;
 
@@ -28,8 +28,8 @@ public class UserResponse {
     public UserResponse(User user) {
         this.id = user.getId();
         this.username = user.getUsername();
-        this.fullName = user.getFullName();
-        this.avatarUrl = user.getAvatarUrl();
+        this.full_name = user.getFull_name();
+        this.avatar_url = user.getAvatar_url();
         this.bio = user.getBio();
         this.createdAt = user.getCreatedAt();
         this.updatedAt = user.getUpdatedAt();
